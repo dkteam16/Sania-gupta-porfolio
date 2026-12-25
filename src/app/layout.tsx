@@ -22,18 +22,44 @@ export const metadata: Metadata = {
   },
 };
 
+const personId = "https://www.saniagupta.com/#person";
+
 const personJsonLd = {
-  "@context": "https://schema.org/",
+  "@context": "https://schema.org",
   "@type": "Person",
+  "@id": personId,
   name: "Sania Gupta",
+  jobTitle: "eCommerce & B2B CRO Strategist",
+  description:
+    "Sania Gupta is the founder of Digital Kangaroos and Cart Potato. She helps B2B and eCommerce brands improve website conversions.",
   url: "https://www.saniagupta.com/",
   image: "https://www.saniagupta.com/sania-gupta-cro-strategist.png",
-  sameAs: "https://in.linkedin.com/in/saniagupta",
-  jobTitle: "Sania Gupta - Founder, Cart Potato & Digital Kangaroos",
-  worksFor: {
-    "@type": "Organization",
-    name: "Cart Potato & Digital Kangaroos",
-  },
+  sameAs: [
+    "https://www.linkedin.com/in/saniagupta/",
+    "https://india.entrepreneur.com/author/sania-gupta2",
+  ],
+  knowsAbout: [
+    "Conversion Rate Optimization",
+    "Shopify",
+    "Shopify CRO",
+    "B2B Web Strategy",
+    "eCommerce Strategy",
+    "User Experience Design",
+  ],
+  worksFor: [
+    {
+      "@type": "Organization",
+      name: "Digital Kangaroos",
+      url: "https://digitalkangaroos.com/",
+      founder: { "@id": personId },
+    },
+    {
+      "@type": "Organization",
+      name: "Cart Potato",
+      url: "https://cartpotato.com/",
+      founder: { "@id": personId },
+    },
+  ],
 };
 
 export default function RootLayout({
@@ -46,6 +72,15 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <script
+          id="person-json-ld"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
+      </head>
       <body className="min-h-full flex flex-col">
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-VQR9G09FBD"
@@ -59,11 +94,6 @@ export default function RootLayout({
             gtag('config', 'G-VQR9G09FBD');
           `}
         </Script>
-        <script
-          id="person-json-ld"
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
-        />
         {children}
       </body>
     </html>

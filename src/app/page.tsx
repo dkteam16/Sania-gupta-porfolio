@@ -33,7 +33,7 @@ export default function StandalonePortfolio() {
     {
       question: "What has she built?",
       answer:
-        "Two specialist agencies and 200+ websites across B2B, healthcare, industrial and D2C — see Case Studies above.",
+        "Two specialist agencies and 500+ websites across B2B, healthcare, industrial and D2C — see Case Studies above.",
     },
     {
       question: "Can I hire her directly for a project?",
@@ -385,8 +385,8 @@ export default function StandalonePortfolio() {
           <div className="lg:col-span-5 relative max-w-[300px] sm:max-w-sm mx-auto lg:max-w-[400px] w-full">
             <div className="rounded-2xl overflow-hidden aspect-[4/5]  relative border border-[#f8f4f4]/10">
               <img
-                src="/Polished Corporate Portrait with Soft Bokeh.png"
-                alt="Headshot — Sania Gupta"
+                src="/sania-gupta-cro-strategist.png"
+                alt="Sania Gupta, Founder of Digital Kangaroos and Cart Potato"
                 className="absolute inset-0 w-full h-full object-cover object-top"
                 fetchPriority="high"
               />

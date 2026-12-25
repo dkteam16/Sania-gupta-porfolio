@@ -27,8 +27,7 @@ const personJsonLd = {
   "@type": "Person",
   name: "Sania Gupta",
   url: "https://www.saniagupta.com/",
-  image:
-    "https://saniagupta.com/extracted_60ec7261-46fe-454a-aa51-5d355901dde5.webp",
+  image: "https://www.saniagupta.com/sania-gupta-cro-strategist.png",
   sameAs: "https://in.linkedin.com/in/saniagupta",
   jobTitle: "Sania Gupta - Founder, Cart Potato & Digital Kangaroos",
   worksFor: {
@@ -60,7 +59,7 @@ export default function RootLayout({
             gtag('config', 'G-VQR9G09FBD');
           `}
         </Script>
-        <Script
+        <script
           id="person-json-ld"
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}

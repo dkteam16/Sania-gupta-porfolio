@@ -308,9 +308,9 @@ export default function StandalonePortfolio() {
       <section className=" text-[#090909] overflow-hidden relative">
         <div className="max-w-[1200px] mx-auto px-3 sm:px-5 lg:px-8 py-6 sm:py-8 lg:py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center relative z-10 border-b border-[#201f1d]/10">
           <div className="lg:col-span-7">
-            <p className="text-lg uppercase tracking-[0.14em] text-[#b68235] font-medium mb-2 sm:mb-3">
+            <h1 className="text-lg uppercase tracking-[0.14em] text-[#b68235] font-medium mb-2 sm:mb-3">
               Founder · eCommerce &amp; B2B CRO Strategist
-            </p>
+            </h1>
             <h1 className="font-serif font-normal text-2xl sm:text-4xl lg:text-5xl leading-[1.12] sm:leading-[1.08] tracking-tight mb-4 sm:mb-5">
               Building high-converting businesses
               <br className="hidden sm:block" /> & not just beautiful{" "}
@@ -413,9 +413,9 @@ export default function StandalonePortfolio() {
           id="about"
           className="py-10 sm:py-12 lg:py-16 grid grid-cols-1 md:grid-cols-[180px_1fr] lg:grid-cols-[220px_1fr] gap-6 sm:gap-12 lg:gap-16 border-b border-[#201f1d]/10"
         >
-          <h6 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 m-0 font-bold">
+          <h2 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 m-0 font-bold">
             About
-          </h6>
+          </h2>
           <div className="max-w-[680px]">
             <p className="text-lg sm:text-lg lg:text-lg italic text-[#b68235] mb-4 sm:mb-5 font-serif">
               "A website is a business asset before it's a design object."
@@ -443,19 +443,19 @@ export default function StandalonePortfolio() {
           </div>
         </section>
 
-        {/* Point of View Section */}
+        {/* Areas of Expertise */}
         <section className="py-10 sm:py-12 lg:py-16 border-b border-[#201f1d]/10">
-          <h6 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-8 sm:mb-10 font-bold">
+          <h2 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-8 sm:mb-10 font-bold">
             Point of view
-          </h6>
+          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
             <div className="rounded-2xl border border-[#201f1d]/12 p-6 sm:p-8 bg-white/50 hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
               <div className="font-serif font-medium text-3xl sm:text-4xl text-[#b68235] tabular-nums mb-3">
                 01
               </div>
-              <h4 className="font-serif text-lg sm:text-xl font-semibold mb-2 text-[#201f1d]">
+              <h3 className="font-serif text-lg sm:text-xl font-semibold mb-2 text-[#201f1d]">
                 Design is a conversion lever
-              </h4>
+              </h3>
               <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-[#201f1d]/75 font-light">
                 Every layout choice is tested against one question: does this
                 move a visitor closer to a decision?
@@ -466,9 +466,9 @@ export default function StandalonePortfolio() {
               <div className="font-serif font-medium text-3xl sm:text-4xl text-[#b68235] tabular-nums mb-3">
                 02
               </div>
-              <h4 className="font-serif text-lg sm:text-xl font-semibold mb-2 text-[#201f1d]">
+              <h3 className="font-serif text-lg sm:text-xl font-semibold mb-2 text-[#201f1d]">
                 B2B and D2C need different playbooks
-              </h4>
+              </h3>
               <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-[#201f1d]/75 font-light">
                 Running both a corporate and a D2C agency is deliberate — the
                 buying psychology, and the fixes, differ completely.
@@ -479,9 +479,9 @@ export default function StandalonePortfolio() {
               <div className="font-serif font-medium text-3xl sm:text-4xl text-[#b68235] tabular-nums mb-3">
                 03
               </div>
-              <h4 className="font-serif text-lg sm:text-xl font-semibold mb-2 text-[#201f1d]">
+              <h3 className="font-serif text-lg sm:text-xl font-semibold mb-2 text-[#201f1d]">
                 CRO is a discipline, not an afterthought
-              </h4>
+              </h3>
               <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-[#201f1d]/75 font-light">
                 Optimization built into the first draft, not a plugin added
                 post-launch.
@@ -495,9 +495,9 @@ export default function StandalonePortfolio() {
           id="clients"
           className="py-10 sm:py-12 lg:py-16 border-b border-[#201f1d]/10"
         >
-          <h6 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-2 font-bold">
-            Case studies
-          </h6>
+          <h2 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-2 font-bold">
+            Case Studies
+          </h2>
           <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-[#201f1d]/75 mb-8 sm:mb-10 font-light">
             A selection of the businesses Digital Kangaroos and Cart Potato have
             worked with spanning healthcare, industrial and D2C.
@@ -619,19 +619,19 @@ export default function StandalonePortfolio() {
           )}
         </section>
 
-        {/* Speaking & Media Section */}
+        {/* Keynote Speaking & Workshops */}
         <section
           id="speaking"
           className="py-10 sm:py-12 lg:py-16 border-b border-[#201f1d]/10"
         >
-          <h6 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-8 sm:mb-10 font-bold">
+          <h2 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-8 sm:mb-10 font-bold">
             Speaking &amp; media
-          </h6>
+          </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-12 lg:gap-16">
             <div>
-              <h3 className="font-serif font-semibold text-xl sm:text-2xl mb-4 sm:mb-5 text-[#201f1d]">
+              <p className="font-serif font-semibold text-xl sm:text-2xl mb-4 sm:mb-5 text-[#201f1d]">
                 Topics
-              </h3>
+              </p>
               <ul className="space-y-3 sm:space-y-4 font-light">
                 {[
                   "The D2C Revenue Leakage Framework: Finding Growth Beyond Paid Advertising",
@@ -654,9 +654,9 @@ export default function StandalonePortfolio() {
             </div>
 
             <div>
-              <h3 className="font-serif font-semibold text-xl sm:text-2xl mb-4 sm:mb-5 text-[#201f1d]">
+              <p className="font-serif font-semibold text-xl sm:text-2xl mb-4 sm:mb-5 text-[#201f1d]">
                 Best suited for
-              </h3>
+              </p>
               <div className="flex flex-wrap gap-2 sm:gap-3 mb-6 sm:mb-8">
                 {[
                   "Business schools and management institutes",
@@ -689,9 +689,9 @@ export default function StandalonePortfolio() {
 
         {/* Speaking Engagements Section */}
         <section className="py-10 sm:py-12 lg:py-16 border-b border-[#201f1d]/10">
-          <h6 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-6 sm:mb-10 font-bold">
+          <p className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-6 sm:mb-10 font-bold">
             Speaking Engagements
-          </h6>
+          </p>
           {/* Speaking Engagements Logos Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 sm:gap-4">
             {[
@@ -728,9 +728,9 @@ export default function StandalonePortfolio() {
 
         {/* Work With Me Section */}
         <section className="py-10 sm:py-12 lg:py-16 border-b border-[#201f1d]/10">
-          <h6 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-6 sm:mb-10 font-bold">
+          <p className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 mb-6 sm:mb-10 font-bold">
             Work with me
-          </h6>
+          </p>
           <div className="grid grid-cols-1 lg:grid-cols-[1.2fr_1fr] gap-8 sm:gap-12 items-start">
             <p className="font-serif text-xl sm:text-2xl lg:text-3xl leading-snug text-[#201f1d]">
               Engagements run through Digital Kangaroos or Cart Potato depending
@@ -758,15 +758,15 @@ export default function StandalonePortfolio() {
 
         {/* FAQ Section */}
         <section className="py-10 sm:py-12 lg:py-16 grid grid-cols-1 md:grid-cols-[180px_1fr] lg:grid-cols-[220px_1fr] gap-6 sm:gap-12">
-          <h6 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 m-0 font-bold">
-            FAQ
-          </h6>
+          <h2 className="text-base sm:text-lg tracking-[0.1em] uppercase text-[#201f1d]/80 m-0 font-bold">
+            Frequently Asked Questions
+          </h2>
           <div className="max-w-[700px] divide-y divide-[#201f1d]/10 border-y border-[#201f1d]/10">
             {faqs.map((faq, index) => {
               const isOpen = openFaq === index;
               return (
                 <div key={faq.question}>
-                  <h6>
+                  <h3>
                     <button
                       type="button"
                       onClick={() => setOpenFaq(isOpen ? null : index)}
@@ -793,7 +793,7 @@ export default function StandalonePortfolio() {
                         }`}
                       />
                     </button>
-                  </h6>
+                  </h3>
                   <div
                     id={`faq-panel-${index}`}
                     role="region"
@@ -822,9 +822,9 @@ export default function StandalonePortfolio() {
         <div className="max-w-[1200px] mx-auto px-4 sm:px-8 lg:px-12 py-8 sm:py-10">
           <div className="flex flex-col md:flex-row justify-between items-start gap-8 mb-10 sm:mb-12">
             <div>
-              <h3 className="font-serif font-medium text-2xl sm:text-3xl lg:text-4xl mb-2 sm:mb-3 text-[#f8f4f4]">
+              <p className="font-serif font-medium text-2xl sm:text-3xl lg:text-4xl mb-2 sm:mb-3 text-[#f8f4f4]">
                 Let's talk.
-              </h3>
+              </p>
               <div className="flex flex-col items-start gap-1 sm:gap-1.5">
                 <a
                   href="mailto:sania@digitalkangaroos.com"
